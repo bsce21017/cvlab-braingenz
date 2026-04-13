@@ -13,6 +13,8 @@ if __name__ == "__main__":
     import uvicorn
     from app.config import settings
 
+import utils.transport
+import utils.session
     uvicorn.run(
         "app.main:app",
         host=settings.APP_HOST,
